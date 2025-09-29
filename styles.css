@@ -1,0 +1,170 @@
+/* Estilo general Messenger */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1c1e21;
+  color: #e4e6eb;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #242526;
+  padding: 10px 15px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #00b2ff;
+}
+
+.nav .menu-btn {
+  background: none;
+  border: none;
+  color: #e4e6eb;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #3a3b3c;
+  position: absolute;
+  top: 50px;
+  right: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.menu li a {
+  display: block;
+  padding: 10px 15px;
+  color: #e4e6eb;
+  text-decoration: none;
+}
+
+.menu li a:hover {
+  background: #00b2ff;
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #242526, #18191a);
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background-color: #00b2ff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cta-btn:hover {
+  background-color: #0090cc;
+}
+
+.section {
+  padding: 30px 20px;
+}
+
+.section h2 {
+  color: #00b2ff;
+  margin-bottom: 20px;
+}
+
+.benefits {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step {
+  background: #3a3b3c;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contacto input,
+.contacto textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.contacto button {
+  background-color: #00b2ff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background-color: #0090cc;
+}
+
+.response {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #242526;
+  font-size: 0.8rem;
+  color: #a0a3a7;
+}
+
+/* Responsive para móvil */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+  .hero p {
+    font-size: 0.9rem;
+  }
+}

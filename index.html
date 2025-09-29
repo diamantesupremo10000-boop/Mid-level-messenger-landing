@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu negocio conectado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">💬 MessengerBiz</div>
+    <nav class="nav">
+      <button id="menuToggle" class="menu-btn">☰</button>
+      <ul id="menu" class="menu hidden">
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Conecta tu micro negocio con más clientes</h1>
+      <p>Este proyecto te ayuda a crecer utilizando herramientas digitales fáciles, rápidas y accesibles.</p>
+      <button class="cta-btn">Quiero empezar</button>
+    </section>
+
+    <section id="beneficios" class="section">
+      <h2>Beneficios para tu negocio</h2>
+      <ul class="benefits">
+        <li>📲 Comunicación directa con clientes.</li>
+        <li>⚡ Respuestas rápidas para más ventas.</li>
+        <li>💼 Imagen profesional en línea.</li>
+        <li>🌍 Llega a más personas fácilmente.</li>
+      </ul>
+    </section>
+
+    <section id="como-funciona" class="section">
+      <h2>Cómo funciona</h2>
+      <div class="steps">
+        <div class="step">1️⃣ Registra tu negocio.</div>
+        <div class="step">2️⃣ Conéctalo a Messenger.</div>
+        <div class="step">3️⃣ Empieza a recibir clientes.</div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contacto">
+      <h2>Contáctanos</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Tu nombre" required>
+        <input type="email" id="email" placeholder="Tu correo" required>
+        <textarea id="message" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="formResponse" class="response"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 MessengerBiz - Impulsando micro negocios</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
